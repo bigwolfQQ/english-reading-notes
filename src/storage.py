@@ -124,6 +124,13 @@ def mark_error(article_id, message):
         conn.commit()
 
 
+def mark_skipped(article_id):
+    """當天沒被選進熱門 top N 的候選文章：標記起來，不再出現在 pending 佇列，也不會累積成堆。"""
+    with _connect() as conn:
+        conn.execute("UPDATE articles SET status='skipped' WHERE id=?", (article_id,))
+        conn.commit()
+
+
 def list_articles(limit=50, only_ready=True) -> list:
     with _connect() as conn:
         query = "SELECT * FROM articles"

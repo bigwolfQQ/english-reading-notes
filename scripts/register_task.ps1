@@ -1,4 +1,5 @@
-﻿# 註冊 Windows 工作排程器，每 30 分鐘自動抓一次新文章並翻譯/解析。
+﻿# 註冊 Windows 工作排程器，每天跑一次：抓新文章、用 Gemini 選出當天最熱門的
+# TOP_N_PER_DAY 篇來翻譯/解析（見 config/.env）。
 # 用 PowerShell 執行:
 #   powershell -ExecutionPolicy Bypass -File .\scripts\register_task.ps1
 
@@ -11,11 +12,8 @@ $TaskName   = "EnglishReadingCoach-Fetch"
 
 $Action = New-ScheduledTaskAction -Execute $PythonExe -Argument "`"$ScriptPath`"" -WorkingDirectory $ProjectDir
 
-# 每天固定時間觸發一次，之後每 30 分鐘重複，持續 24 小時（等於全天每 30 分鐘跑一次）。
+# 每天固定時間觸發一次。
 $Trigger = New-ScheduledTaskTrigger -Daily -At 07:00am
-$Trigger.Repetition = (New-ScheduledTaskTrigger -Once -At 07:00am `
-    -RepetitionInterval (New-TimeSpan -Minutes 30) `
-    -RepetitionDuration (New-TimeSpan -Days 1)).Repetition
 
 $Settings = New-ScheduledTaskSettingsSet -StartWhenAvailable -MultipleInstances IgnoreNew
 

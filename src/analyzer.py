@@ -44,6 +44,18 @@ PROMPT_TEMPLATE = """你是專門幫台灣英語學習者精讀英文新聞、�
 """
 
 
+RANK_PROMPT_TEMPLATE = """以下是今天抓到的英文新聞標題清單，讀者是正在準備 TOEIC（多益）考試的台灣英語學習者。
+請從中選出 {top_n} 篇「最熱門、最值得精讀」的文章——優先選對讀者有新聞價值、
+話題性高（財經、職場、產業、生活、國際時事等）的文章，避免選純地方瑣事或過於冷僻的題材。
+
+候選清單（格式：id. [來源] 標題）：
+{listing}
+
+請「只」回傳一個 JSON 物件，不要加任何說明文字、不要用 markdown code fence，格式如下：
+{{"ids": [選中的 id, ...]}}
+"""
+
+
 class AnalyzeError(RuntimeError):
     pass
 
@@ -88,6 +100,36 @@ def analyze(title: str, paragraphs: list) -> dict:
         "vocab": data.get("vocab", []),
         "grammar": data.get("grammar_notes", []),
     }
+
+
+def rank_popular(articles: list, top_n: int) -> list:
+    """用 Gemini 從候選標題中挑出最熱門/最值得精讀的 top_n 篇，回傳文章 id 清單。"""
+    listing = "\n".join(f"{a['id']}. [{a['source_name']}] {a['title_en']}" for a in articles)
+    prompt = RANK_PROMPT_TEMPLATE.format(top_n=top_n, listing=listing)
+    model = os.environ.get("GEMINI_MODEL") or _DEFAULT_MODEL
+
+    client = _client()
+    try:
+        response = client.models.generate_content(
+            model=model,
+            contents=prompt,
+            config={"response_mime_type": "application/json"},
+        )
+    except errors.APIError as e:
+        raise AnalyzeError(f"Gemini API 呼叫失敗（{e.code}）：{e.message}") from e
+
+    data = _parse_json(response.text or "")
+    valid_ids = {a["id"] for a in articles}
+    raw_ids = data.get("ids", [])
+    ids = []
+    for i in raw_ids:
+        try:
+            i = int(i)
+        except (TypeError, ValueError):
+            continue
+        if i in valid_ids:
+            ids.append(i)
+    return ids[:top_n]
 
 
 def _parse_json(text: str) -> dict:

@@ -1,5 +1,6 @@
 """
-主排程：抓 RSS 找新文章 -> 下載內文 -> 翻譯/解析 -> 存進資料庫。
+主排程（每天跑一次）：抓 RSS 找新文章 -> 用 Gemini 選出當天最熱門的 TOP_N_PER_DAY 篇
+-> 下載內文 -> 翻譯/解析 -> 存進資料庫。沒被選中的候選標記成 skipped，不會累積。
 
 用法:
   python src/check_new.py
@@ -54,11 +55,31 @@ def discover_new_articles() -> int:
     return found
 
 
-def process_pending(max_articles: int) -> int:
-    """把 pending 的文章下載內文（手動貼上的已經有內文）、送去翻譯解析，最多處理 max_articles 篇。"""
-    pending = storage.list_pending(max_articles)
+def pick_top_popular(top_n: int) -> list:
+    """從所有 pending 候選中，用 Gemini 選出當天最熱門的 top_n 篇；其餘標記成 skipped，
+    避免候選越堆越多。候選數量不多於 top_n 時就直接全部處理，不用多花一次 API 呼叫去排名。"""
+    candidates = storage.list_pending(200)
+    if not candidates:
+        return []
+    if len(candidates) <= top_n:
+        return candidates
+
+    chosen_ids = analyzer.rank_popular(candidates, top_n)
+    if not chosen_ids:
+        # 排名失敗或回傳空清單：保底選最新的 top_n 篇，其餘一樣標記 skipped
+        chosen_ids = [a["id"] for a in candidates[-top_n:]]
+
+    chosen = [a for a in candidates if a["id"] in chosen_ids]
+    for a in candidates:
+        if a["id"] not in chosen_ids:
+            storage.mark_skipped(a["id"])
+    return chosen
+
+
+def process_articles(articles: list) -> int:
+    """把文章下載內文（手動貼上的已經有內文）、送去翻譯解析。"""
     processed = 0
-    for article in pending:
+    for article in articles:
         try:
             if article.get("body_en_json"):
                 paragraphs = json.loads(article["body_en_json"])
@@ -116,21 +137,19 @@ def publish_public_site():
 
 def main():
     _load_env_file()
-    max_articles = int(os.environ.get("MAX_ARTICLES_PER_RUN", "8"))
+    top_n = int(os.environ.get("TOP_N_PER_DAY", "4"))
 
     found = discover_new_articles()
     if found:
         print(f"發現 {found} 篇新文章")
 
-    processed = process_pending(max_articles)
+    top_articles = pick_top_popular(top_n)
+    if not top_articles:
+        return
+
+    processed = process_articles(top_articles)
     if processed:
         print(f"本次完成翻譯/解析 {processed} 篇")
-
-    remaining = storage.count_pending()
-    if remaining:
-        print(f"還有 {remaining} 篇排隊，留到下次排程處理")
-
-    if processed:
         publish_public_site()
 
 
