@@ -1,0 +1,15 @@
+{
+  "date": "2026-09-12",
+  "weekday": "星期六",
+  "type": "news_vocab",
+  "theme": "A Library of Things - 物品圖書館",
+  "items": [
+    {"word": "lend (v.)", "meaning": "出借", "example": "The library lends tools as well as books."},
+    {"word": "borrow (v.)", "meaning": "借入", "example": "You can borrow a sewing machine for two weeks."},
+    {"word": "spread (v.)", "meaning": "擴展、傳播", "example": "The idea is spreading to smaller towns."},
+    {"word": "neighbor (n.)", "meaning": "鄰居", "example": "The program helps neighbors meet each other."},
+    {"word": "organizer (n.)", "meaning": "主辦者", "example": "Organizers hope more libraries will join."},
+    {"word": "hub (n.)", "meaning": "中心、樞紐", "example": "Libraries are becoming lively community hubs."}
+  ],
+  "artifact_url": "https://claude.ai/artifact/N8a7JumHukKgyZtkSX94Ro"
+}

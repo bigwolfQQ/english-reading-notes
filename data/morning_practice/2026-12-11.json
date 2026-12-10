@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-11",
+  "weekday": "星期五",
+  "type": "dialogue",
+  "theme": "寵物與家庭 - Adopting a New Puppy",
+  "items": [
+    {"speaker": "JAKE", "en": "Hey Mia, you look exhausted. Rough weekend?", "zh": "嘿,Mia,妳看起來很累。週末不太順利嗎?"},
+    {"speaker": "MIA", "en": "Yeah, we adopted a puppy on Saturday, and he barked all night.", "zh": "對啊,我們星期六領養了一隻小狗,牠整晚都在叫。"},
+    {"speaker": "JAKE", "en": "Oh wow, congratulations! What breed is he?", "zh": "哇,恭喜!牠是什麼品種?"},
+    {"speaker": "MIA", "en": "He's a mixed breed, really small and fluffy. My daughter named him Biscuit.", "zh": "牠是混種的,很小、毛很蓬鬆。我女兒幫牠取名叫「餅乾」。"},
+    {"speaker": "JAKE", "en": "That's adorable. How's the rest of the family handling it?", "zh": "好可愛喔。家裡其他人還適應得來嗎?"},
+    {"speaker": "MIA", "en": "My husband loves him, but our cat is not impressed at all.", "zh": "我先生很愛牠,但我們家的貓完全不領情。"},
+    {"speaker": "JAKE", "en": "Ha, cats take time. Just give them a few weeks to get used to each other.", "zh": "哈,貓需要時間。給牠們幾個星期互相適應就好。"},
+    {"speaker": "MIA", "en": "I hope so. At least the kids are thrilled to have a dog finally.", "zh": "希望如此。至少孩子們終於有狗狗陪,超開心的。"}
+  ],
+  "artifact_url": "https://claude.ai/artifact/Tw9Y1Q8fkDELmGNahsRweY"
+}

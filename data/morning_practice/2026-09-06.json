@@ -1,0 +1,15 @@
+{
+  "date": "2026-09-06",
+  "weekday": "星期日",
+  "type": "news_vocab",
+  "theme": "A Solar-Powered Ship Completes Its First Crossing",
+  "items": [
+    {"word": "vessel (n.)", "meaning": "船隻，大型船舶", "example": "The vessel carried electronics and clothing between Japan and the United States."},
+    {"word": "voyage (n.)", "meaning": "航行，航程", "example": "The ship has just completed its first voyage across the Pacific Ocean."},
+    {"word": "milestone (n.)", "meaning": "里程碑", "example": "The crossing marks a major milestone for clean shipping."},
+    {"word": "emissions (n.)", "meaning": "排放（物），尤指廢氣", "example": "Shipping produces almost three percent of the world's carbon emissions."},
+    {"word": "gap (n.)", "meaning": "差距", "example": "The company believes future models will close that gap."},
+    {"word": "promising (adj.)", "meaning": "有前景的，有希望的", "example": "Many experts see solar cargo ships as a promising step toward greener global trade."}
+  ],
+  "artifact_url": "https://claude.ai/artifact/SygR3hoqxkJy1edEp7UNcM"
+}

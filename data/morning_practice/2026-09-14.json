@@ -1,0 +1,17 @@
+{
+  "date": "2026-09-14",
+  "weekday": "星期一",
+  "type": "dialogue",
+  "theme": "Checking Into a Hotel - 飯店入住對話",
+  "items": [
+    {"speaker": "A", "en": "Hi, I have a reservation under the name Chen.", "zh": "嗨，我用陳的名字訂了房。"},
+    {"speaker": "B", "en": "Let me check... Yes, I see it here. A double room for two nights.", "zh": "我確認一下……有的，我看到了。雙人房，住兩晚。"},
+    {"speaker": "A", "en": "That's right. Is breakfast included?", "zh": "沒錯。有包含早餐嗎？"},
+    {"speaker": "B", "en": "Yes, it's served from seven to ten in the morning, on the second floor.", "zh": "有的，早上七點到十點在二樓供應。"},
+    {"speaker": "A", "en": "Great. Also, could I get a room away from the elevator? I'm a light sleeper.", "zh": "太好了。另外，可以幫我安排離電梯遠一點的房間嗎？我睡眠很淺。"},
+    {"speaker": "B", "en": "Sure, no problem. I'll put you in room five-one-two, it's at the end of the hallway.", "zh": "沒問題。我幫您安排512號房，在走廊底端。"},
+    {"speaker": "A", "en": "Perfect, thank you. What time is check-out?", "zh": "太好了，謝謝。退房時間是幾點？"},
+    {"speaker": "B", "en": "Check-out is at eleven a.m., and you're welcome to store your luggage afterward if needed.", "zh": "退房時間是上午十一點，之後如果需要也可以寄放行李。"}
+  ],
+  "artifact_url": "https://claude.ai/artifact/LudhUPsH1szFG9ZALYJTNi"
+}

@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-09",
+  "weekday": "星期三",
+  "type": "dialogue",
+  "theme": "獸醫診所報到 - 帶狗狗 Luna 做年度健康檢查",
+  "items": [
+    {"speaker": "A", "en": "Good morning! Do you have an appointment today?", "zh": "早安！您今天有預約嗎？"},
+    {"speaker": "B", "en": "Yes, I booked a ten o'clock slot for my dog's annual check-up.", "zh": "有的，我幫我的狗預約了十點的年度健康檢查。"},
+    {"speaker": "A", "en": "Great, can I get your dog's name and your last name, please?", "zh": "好的，可以給我您狗狗的名字和您的姓嗎？"},
+    {"speaker": "B", "en": "Her name is Luna, and my last name is Chen.", "zh": "她叫 Luna，我姓陳。"},
+    {"speaker": "A", "en": "Perfect, I found your appointment. Has Luna had any health issues since her last visit?", "zh": "太好了，我找到您的預約了。Luna 上次看診之後有任何健康問題嗎？"},
+    {"speaker": "B", "en": "She's been scratching her ears a lot lately, so I'd like the vet to take a look at that too.", "zh": "她最近常常抓耳朵，所以我也想請獸醫檢查一下那個部分。"},
+    {"speaker": "A", "en": "No problem, I'll add that to her chart. The vet will call you in shortly.", "zh": "沒問題，我會把這個記到她的病歷上。獸醫很快就會叫您進去。"},
+    {"speaker": "B", "en": "Thank you so much. We'll just wait over there.", "zh": "太感謝了。我們就在那邊等。"}
+  ],
+  "artifact_url": "https://claude.ai/artifact/5qGXDAXFzSGkvtFxSvJfFs"
+}

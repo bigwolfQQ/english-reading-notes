@@ -1,0 +1,19 @@
+{
+  "date": "2026-09-07",
+  "weekday": "星期一",
+  "type": "dialogue",
+  "theme": "Monday Morning Coffee Chat - 生活對話",
+  "items": [
+    {"speaker": "Mia", "en": "Good morning, Jake! How was your weekend?", "zh": "早安,Jake!你週末過得如何?"},
+    {"speaker": "Jake", "en": "It was great, thanks! I finally went hiking with my sister.", "zh": "很棒,謝謝!我終於跟我妹妹去爬山了。"},
+    {"speaker": "Mia", "en": "Oh nice, where did you go?", "zh": "喔真好,你們去哪裡?"},
+    {"speaker": "Jake", "en": "We hiked up to Elephant Mountain. The view was amazing.", "zh": "我們爬到象山。景色美極了。"},
+    {"speaker": "Mia", "en": "I've been wanting to go there. Was it crowded?", "zh": "我一直想去那裡。會很多人嗎?"},
+    {"speaker": "Jake", "en": "Not too bad, actually. We got there early, around seven.", "zh": "其實還好。我們很早到,大概七點左右。"},
+    {"speaker": "Mia", "en": "Smart move. I always show up too late and it's packed.", "zh": "聰明的做法。我每次都太晚到,結果人擠人。"},
+    {"speaker": "Jake", "en": "Yeah, mornings are definitely the way to go. You should join us next time.", "zh": "對啊,早上去絕對是比較好的選擇。你下次應該跟我們一起去。"},
+    {"speaker": "Mia", "en": "I'd love that. Just let me know when you're planning the next hike.", "zh": "我很樂意。你們計劃下次爬山時記得跟我說一聲。"},
+    {"speaker": "Jake", "en": "Will do. Coffee first though — I need caffeine before anything else today.", "zh": "沒問題。不過要先喝咖啡——今天做任何事之前我都需要先來點咖啡因。"}
+  ],
+  "artifact_url": "https://claude.ai/artifact/M59q33ZeQNutvYoNVZCnWw"
+}

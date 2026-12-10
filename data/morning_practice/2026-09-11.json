@@ -1,0 +1,17 @@
+{
+  "date": "2026-09-11",
+  "weekday": "星期五",
+  "type": "dialogue",
+  "theme": "咖啡店裡的旅行閒聊",
+  "items": [
+    {"speaker": "EMMA", "en": "Hey, Jason! I haven't seen you in ages. How was your trip to Japan?", "zh": "嗨,Jason!好久不見了。你去日本的旅行怎麼樣?"},
+    {"speaker": "JASON", "en": "It was amazing! We spent five days in Kyoto and two in Osaka.", "zh": "太棒了!我們在京都待了五天,在大阪待了兩天。"},
+    {"speaker": "EMMA", "en": "That sounds perfect. Was the weather nice?", "zh": "聽起來很棒。天氣好嗎?"},
+    {"speaker": "JASON", "en": "Mostly sunny, but it rained on the last day. We didn't mind, though.", "zh": "大部分時間都是晴天,但最後一天下雨了。不過我們不太在意。"},
+    {"speaker": "EMMA", "en": "What was your favorite part of the trip?", "zh": "這次旅行你最喜歡哪個部分?"},
+    {"speaker": "JASON", "en": "Definitely the food. We tried so many local dishes every single day.", "zh": "絕對是美食。我們每天都嘗試很多當地料理。"},
+    {"speaker": "EMMA", "en": "I'm so jealous! I really need to plan a trip like that soon.", "zh": "我好羨慕!我真的該儘快計畫一次這樣的旅行了。"},
+    {"speaker": "JASON", "en": "You should! I can send you our itinerary if you want some ideas.", "zh": "你應該去!如果你想要一些靈感,我可以把我們的行程表寄給你。"}
+  ],
+  "artifact_url": "https://claude.ai/artifact/BY7ChbsyvbbcktkHf7PiTs"
+}
