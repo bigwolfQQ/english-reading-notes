@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-10",
+  "weekday": "星期四",
+  "theme": "社群媒體英文",
+  "phrases": [
+    {
+      "en": "go viral",
+      "zh": "（在網路上）爆紅、瘋傳",
+      "example": "Her video went viral overnight, with over ten million views."
+    },
+    {
+      "en": "double-tap",
+      "zh": "點兩下（Instagram 上點愛心的動作）",
+      "example": "Just double-tap the photo if you like it."
+    },
+    {
+      "en": "throwback (photo/post)",
+      "zh": "懷舊照片／讓人想起過去的貼文",
+      "example": "I posted an old throwback photo from my college days."
+    },
+    {
+      "en": "doomscrolling",
+      "zh": "無意識地瘋狂刷（負面）資訊停不下來",
+      "example": "I caught myself doomscrolling the news again before bed."
+    },
+    {
+      "en": "follow back",
+      "zh": "回追、互相追蹤",
+      "example": "I followed her, but she never followed back."
+    },
+    {
+      "en": "slide into someone's DMs",
+      "zh": "私訊搭訕、偷偷傳訊息給某人",
+      "example": "He slid into her DMs after seeing her travel photos."
+    }
+  ],
+  "artifact_url": "https://claude.ai/code/artifact/d1f641be-4b8b-4630-b0ce-e31459df185a"
+}

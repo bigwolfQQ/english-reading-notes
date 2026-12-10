@@ -154,7 +154,56 @@ public repo 也可以，只是要記得**不要**把 `data/articles.db`、`confi
 （SSH deploy key 或 personal access token），這步驟需要你自己的 GitHub 帳號權限，
 我沒辦法代勞；設定好之後可以在排程腳本裡加一段 `git add docs && git commit -m "update" && git push`。
 
-## 8. 部署到雲端主機（不用開電腦、24 小時常駐）
+## 8. 每日晨練 LINE 推播（選用）
+
+每天早上把當天新文章的標題翻譯、重點單字、公開版網頁連結整理成一則訊息，
+推播到你手機的 LINE。**用自己獨立申請的 LINE 官方帳號**，不跟 tender-watch/
+stock-alert/flight-alert 共用額度。
+
+跟那幾個專案不同的是：這裡用 **broadcast**（推播給官方帳號的所有好友）而不是
+指定 User ID 的 push——因為這個官方帳號只會加你自己一個好友，效果一樣，
+但省掉另外架 webhook + ngrok 抓 User ID 的步驟，設定更快。
+
+1. 前往 [LINE Official Account Manager](https://manager.line.biz/) → 建立帳號，
+   名稱建議取「每日英文晨練」方便分辨。
+2. **設定 → Messaging API** 點「啟用」，選擇/建立一個 Provider。
+3. 到 [LINE Developers Console](https://developers.line.biz/console/)，找到剛建立
+   的 Channel → **Messaging API** 分頁最下方，**Channel access token** 點
+   「Issue」發行一組長期 token，複製起來。
+4. 同一頁的 QR Code，用手機 LINE 掃描，把這個官方帳號加為好友（一定要加，
+   不然收不到推播）。
+5. 把 token 填進 `config/.env`：
+
+```
+LINE_CHANNEL_ACCESS_TOKEN=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+```
+
+6. 測試推播：
+
+```powershell
+python manage.py test-line
+```
+
+手機 LINE 收到「✅ 測試訊息」就代表設定成功。
+
+7. 註冊每天自動推播（預設 07:30，排在抓文章排程之後）：
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\scripts\register_daily_digest_task.ps1
+```
+
+想改時間：加 `-At "08:00am"` 參數。想手動測試今天的摘要內容（不等排程）：
+
+```powershell
+python manage.py send-digest
+```
+
+如果今天還沒有處理完的新文章，這個指令不會送出任何訊息（避免空白推播）。
+
+- 想暫停：工作排程器圖形介面找到 `EnglishReadingCoach-DailyDigest` 按「停用」。
+- 想完全移除：`Unregister-ScheduledTask -TaskName 'EnglishReadingCoach-DailyDigest' -Confirm:$false`
+
+## 9. 部署到雲端主機（不用開電腦、24 小時常駐）
 
 跟 `stock-alert` 專案一樣的做法，可以搬到同一台 GCP Always Free VM 上常駐：
 `check_new.py` 用 systemd timer 每 30 分鐘觸發一次，`web/app.py` 用 systemd service 常駐、
@@ -179,6 +228,8 @@ english-reading-coach/
     storage.py                       # SQLite 存取
     check_new.py                      # 主邏輯：發現新文章 -> 翻譯解析 -> 存檔
     public_site.py                     # 匯出公開版靜態網頁（給 GitHub Pages 用）
+    linebot.py                          # 每日晨練 LINE 推播（broadcast，獨立帳號）
+    daily_digest.py                      # 組合今天的晨練摘要並推播
   web/
     app.py                              # 私人版網頁介面 (Flask)：完整原文+翻譯+整篇朗讀
     templates/                           # 文章列表、文章詳細頁、手動貼上文章表單
@@ -192,6 +243,7 @@ english-reading-coach/
   scripts/
     register_task.ps1                     # 註冊抓文章排程（每 30 分鐘）
     register_web_task.ps1                  # 註冊網頁介面開機自動啟動
+    register_daily_digest_task.ps1          # 註冊每日晨練 LINE 推播排程（預設 07:30）
   logs/
 ```
 

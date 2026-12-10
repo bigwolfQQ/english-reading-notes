@@ -76,6 +76,16 @@ def pick_top_popular(top_n: int) -> list:
     return chosen
 
 
+def process_pending(limit: int) -> int:
+    """取出最多 limit 篇 pending 文章（依加入順序），翻譯/解析並存檔。
+    跟 pick_top_popular 不同：這裡不做熱門排名、也不會把其餘候選標記 skipped，
+    單純依序處理，給 manage.py 的 fetch/retry/reanalyze 手動指令用。"""
+    articles = storage.list_pending(limit)
+    if not articles:
+        return 0
+    return process_articles(articles)
+
+
 def process_articles(articles: list) -> int:
     """把文章下載內文（手動貼上的已經有內文）、送去翻譯解析。"""
     processed = 0

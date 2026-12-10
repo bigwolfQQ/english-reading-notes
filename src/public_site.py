@@ -13,6 +13,7 @@ from pathlib import Path
 
 import jinja2
 
+import morning_practice
 import storage
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
@@ -50,7 +51,8 @@ def export(output_dir=None) -> int:
     )
 
     index_html = env.get_template("index.html").render(
-        articles=articles, static_prefix="static/", root_prefix=""
+        articles=articles, static_prefix="static/", root_prefix="",
+        morning_practice=morning_practice.load_latest(),
     )
     (output_dir / "index.html").write_text(index_html, encoding="utf-8")
 

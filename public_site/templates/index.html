@@ -19,4 +19,20 @@
   </li>
   {% endfor %}
 </ul>
+
+{% if morning_practice %}
+<section class="practice-section">
+  <h2>☀️ 每日英文晨練</h2>
+  <p class="meta">{{ morning_practice.date }}・{{ morning_practice.weekday }}・主題：{{ morning_practice.theme }}</p>
+  <ul class="vocab-list">
+    {% for p in morning_practice.phrases %}
+    <li>
+      <strong>{{ p.en }}</strong>
+      <span class="meaning">{{ p.zh }}</span>
+      <div class="example">{{ p.example }}</div>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+{% endif %}
 {% endblock %}

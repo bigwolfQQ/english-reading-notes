@@ -19,6 +19,19 @@ import check_new
 import storage
 
 
+def cmd_test_line(_args):
+    import linebot
+
+    linebot.send_line_message("✅ 測試訊息：每日英文晨練 LINE 推播設定成功！")
+    print("已送出測試訊息，檢查手機 LINE 有沒有收到")
+
+
+def cmd_send_digest(_args):
+    import daily_digest
+
+    daily_digest.main()
+
+
 def cmd_fetch(_args):
     check_new._load_env_file()
     found = check_new.discover_new_articles()
@@ -129,6 +142,14 @@ def main():
     sub.add_parser(
         "test-translate", help="測試 Gemini API 翻譯/解析是否設定成功"
     ).set_defaults(func=cmd_test_translate)
+
+    sub.add_parser(
+        "test-line", help="測試每日晨練 LINE 推播是否設定成功（會真的送一則測試訊息）"
+    ).set_defaults(func=cmd_test_line)
+
+    sub.add_parser(
+        "send-digest", help="手動推播今天的晨練摘要（排程會自動呼叫這個邏輯，這裡是手動測試用）"
+    ).set_defaults(func=cmd_send_digest)
 
     p_export = sub.add_parser(
         "export-public", help="把文章匯出成靜態網頁（標題翻譯/單字/文法，不含完整原文），給 GitHub Pages 用"

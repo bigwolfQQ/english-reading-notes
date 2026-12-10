@@ -230,6 +230,14 @@ body {
   font-family: inherit;
 }
 
+.practice-section {
+  margin-top: 1.6rem;
+  padding-top: 1.2rem;
+  border-top: 1px solid #e5e7eb;
+}
+
+.practice-section h2 { font-size: 1.1rem; margin-bottom: 0.3rem; }
+
 .manual-form button {
   align-self: flex-start;
   background: #2563eb;
