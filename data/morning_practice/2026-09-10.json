@@ -1,0 +1,43 @@
+{
+  "date": "2026-09-10",
+  "weekday": "星期四",
+  "theme": "安排與敲定計畫（Making Plans）",
+  "phrases": [
+    {
+      "en": "Are you free this weekend?",
+      "zh": "你這個週末有空嗎？",
+      "example": "Hey, are you free this weekend? I was thinking we could grab lunch."
+    },
+    {
+      "en": "Let's play it by ear.",
+      "zh": "到時候再看看、隨機應變（不先訂死計畫）",
+      "example": "I'm not sure about my schedule yet, so let's just play it by ear."
+    },
+    {
+      "en": "I'll pencil you in for Friday.",
+      "zh": "我先把你排進星期五（暫定，之後可能會調整）",
+      "example": "I'll pencil you in for Friday afternoon, but let me know if anything changes."
+    },
+    {
+      "en": "Can we push it back to next week?",
+      "zh": "我們可以把它延到下週嗎？",
+      "example": "Something came up at work — can we push the meeting back to next week?"
+    },
+    {
+      "en": "That works for me.",
+      "zh": "那對我來說可以、沒問題",
+      "example": "Three o'clock on Thursday? That works for me."
+    },
+    {
+      "en": "I might have to take a rain check.",
+      "zh": "我可能得改天了（婉拒邀約，但保留下次機會）",
+      "example": "I'm really busy this month, so I might have to take a rain check on dinner."
+    },
+    {
+      "en": "Let's touch base before we finalize anything.",
+      "zh": "在敲定任何事之前，我們先聯繫確認一下",
+      "example": "Let's touch base on Wednesday before we finalize anything for the trip."
+    }
+  ],
+  "artifact_url": "https://claude.ai/artifact/Lt7FHtbqPSdfDXq45ifWkK"
+}

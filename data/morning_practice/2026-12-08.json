@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-08",
+  "weekday": "星期二",
+  "theme": "交通出行（Getting Around）",
+  "phrases": [
+    {
+      "en": "catch a cab",
+      "zh": "攔計程車、搭計程車",
+      "example": "I'm running late, so I'll just catch a cab."
+    },
+    {
+      "en": "miss the bus",
+      "zh": "錯過公車",
+      "example": "If we don't hurry, we're going to miss the bus."
+    },
+    {
+      "en": "rush hour",
+      "zh": "尖峰時段、通勤壅塞時間",
+      "example": "Traffic is terrible during rush hour on weekdays."
+    },
+    {
+      "en": "hop on",
+      "zh": "跳上（交通工具）、趕緊搭上",
+      "example": "Just hop on the next train; it leaves in five minutes."
+    },
+    {
+      "en": "stuck in traffic",
+      "zh": "卡在車陣中、被困在交通裡",
+      "example": "I was stuck in traffic for almost an hour this morning."
+    },
+    {
+      "en": "take a detour",
+      "zh": "繞道、改道而行",
+      "example": "There's road construction ahead, so we'll need to take a detour."
+    },
+    {
+      "en": "running late",
+      "zh": "快遲到了、來不及了",
+      "example": "I'm running late for my flight, so let's go straight to the gate."
+    }
+  ],
+  "artifact_url": "https://claude.ai/artifact/63Spo48WiXiat1YNJjqqMA"
+}
