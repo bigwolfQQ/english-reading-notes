@@ -2,7 +2,9 @@
   "date": "2026-09-10",
   "weekday": "星期四",
   "theme": "安排與敲定計畫（Making Plans）",
-  "phrases": [
+  "artifact_url": "https://claude.ai/artifact/Lt7FHtbqPSdfDXq45ifWkK",
+  "type": "phrases",
+  "items": [
     {
       "en": "Are you free this weekend?",
       "zh": "你這個週末有空嗎？",
@@ -38,6 +40,5 @@
       "zh": "在敲定任何事之前，我們先聯繫確認一下",
       "example": "Let's touch base on Wednesday before we finalize anything for the trip."
     }
-  ],
-  "artifact_url": "https://claude.ai/artifact/Lt7FHtbqPSdfDXq45ifWkK"
+  ]
 }

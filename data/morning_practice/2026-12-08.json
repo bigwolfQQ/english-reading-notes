@@ -2,7 +2,9 @@
   "date": "2026-12-08",
   "weekday": "星期二",
   "theme": "交通出行（Getting Around）",
-  "phrases": [
+  "artifact_url": "https://claude.ai/artifact/63Spo48WiXiat1YNJjqqMA",
+  "type": "phrases",
+  "items": [
     {
       "en": "catch a cab",
       "zh": "攔計程車、搭計程車",
@@ -38,6 +40,5 @@
       "zh": "快遲到了、來不及了",
       "example": "I'm running late for my flight, so let's go straight to the gate."
     }
-  ],
-  "artifact_url": "https://claude.ai/artifact/63Spo48WiXiat1YNJjqqMA"
+  ]
 }

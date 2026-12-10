@@ -53,9 +53,19 @@ def build_message(practice: dict, articles: list) -> str:
 
     if practice:
         lines.append(f"📝 今日主題：{practice['theme']}")
-        for p in practice["phrases"]:
-            lines.append(f"・{p['en']} — {p['zh']}")
-            lines.append(f"  {p['example']}")
+        items = practice.get("items", [])
+        if practice.get("type") == "dialogue":
+            for line in items:
+                lines.append(f"・{line['speaker']}: {line['en']}")
+                lines.append(f"  {line['zh']}")
+        elif practice.get("type") == "news_vocab":
+            for w in items:
+                lines.append(f"・{w['word']} — {w['meaning']}")
+                lines.append(f"  {w['example']}")
+        else:
+            for p in items:
+                lines.append(f"・{p['en']} — {p['zh']}")
+                lines.append(f"  {p['example']}")
         lines.append(f"👉 {PUBLIC_SITE_BASE_URL}/")
         lines.append("")
 

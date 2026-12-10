@@ -25,13 +25,31 @@
   <h2>☀️ 每日英文晨練</h2>
   <p class="meta">{{ morning_practice.date }}・{{ morning_practice.weekday }}・主題：{{ morning_practice.theme }}</p>
   <ul class="vocab-list">
-    {% for p in morning_practice.phrases %}
-    <li>
-      <strong>{{ p.en }}</strong>
-      <span class="meaning">{{ p.zh }}</span>
-      <div class="example">{{ p.example }}</div>
-    </li>
-    {% endfor %}
+    {% if morning_practice.type == "dialogue" %}
+      {% for line in morning_practice['items'] %}
+      <li>
+        <strong>{{ line.speaker }}</strong>
+        <div class="example">{{ line.en }}</div>
+        <span class="meaning">{{ line.zh }}</span>
+      </li>
+      {% endfor %}
+    {% elif morning_practice.type == "news_vocab" %}
+      {% for w in morning_practice['items'] %}
+      <li>
+        <strong>{{ w.word }}</strong>
+        <span class="meaning">{{ w.meaning }}</span>
+        <div class="example">{{ w.example }}</div>
+      </li>
+      {% endfor %}
+    {% else %}
+      {% for p in morning_practice['items'] %}
+      <li>
+        <strong>{{ p.en }}</strong>
+        <span class="meaning">{{ p.zh }}</span>
+        <div class="example">{{ p.example }}</div>
+      </li>
+      {% endfor %}
+    {% endif %}
   </ul>
 </section>
 {% endif %}

@@ -1,8 +1,9 @@
 {
   "date": "2026-12-10",
   "weekday": "星期四",
+  "type": "phrases",
   "theme": "社群媒體英文",
-  "phrases": [
+  "items": [
     {
       "en": "go viral",
       "zh": "（在網路上）爆紅、瘋傳",
