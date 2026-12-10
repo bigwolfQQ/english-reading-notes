@@ -1,6 +1,9 @@
 """
-每日英文晨練：把今天處理完的新文章整理成一則 LINE 摘要（標題翻譯 + 重點單字 +
-連回公開版網頁的連結），推播出去。
+每日英文晨練：推播到 LINE 的內容分兩塊——
+  1. 當天的「英語晨練」短句/片語練習（你在 claude.ai 用 Artifact 自己挑主題
+     產生的，同步進 morning_practice.py 存的 JSON 快照）
+  2. 當天處理完的新聞文章標題翻譯/重點單字（Taipei Times/Focus Taiwan 管線）
+兩塊都沒有時才不推播；只要有一塊有內容就送出。
 
 用法（排程用，見 scripts/register_daily_digest_task.ps1）:
   python src/daily_digest.py
@@ -12,6 +15,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import linebot
+import morning_practice
 import storage
 
 PUBLIC_SITE_BASE_URL = "https://bigwolfqq.github.io/english-reading-notes"
@@ -26,27 +30,45 @@ def _todays_ready_articles() -> list:
     return [a for a in articles if (a["fetched_at"] or "")[:10] == today]
 
 
-def build_message(articles: list) -> str:
-    lines = ["☀️ 每日英文晨練", f"今天有 {len(articles)} 篇新文章：", ""]
-    for a in articles:
-        lines.append(f"📰 {a['title_zh']}")
-        lines.append(f"({a['title_en']})")
-        for v in a["vocab"][:VOCAB_PER_ARTICLE]:
-            lines.append(f"・{v['word']} ({v.get('pos', '')}) {v['meaning_zh']}")
-        lines.append(f"👉 {PUBLIC_SITE_BASE_URL}/articles/{a['id']}.html")
+def _todays_practice() -> dict:
+    today = dt.date.today().isoformat()
+    practice = morning_practice.load_for_date(today)
+    return practice
+
+
+def build_message(practice: dict, articles: list) -> str:
+    lines = ["☀️ 每日英文晨練", ""]
+
+    if practice:
+        lines.append(f"📝 今日主題：{practice['theme']}")
+        for p in practice["phrases"]:
+            lines.append(f"・{p['en']} — {p['zh']}")
+            lines.append(f"  {p['example']}")
+        lines.append(f"👉 {PUBLIC_SITE_BASE_URL}/")
         lines.append("")
+
+    if articles:
+        lines.append(f"📰 今天有 {len(articles)} 篇新文章：")
+        for a in articles:
+            lines.append(f"・{a['title_zh']}（{a['title_en']}）")
+            for v in a["vocab"][:VOCAB_PER_ARTICLE]:
+                lines.append(f"  - {v['word']} ({v.get('pos', '')}) {v['meaning_zh']}")
+            lines.append(f"  👉 {PUBLIC_SITE_BASE_URL}/articles/{a['id']}.html")
+        lines.append("")
+
     return "\n".join(lines).strip()
 
 
 def main():
+    practice = _todays_practice()
     articles = _todays_ready_articles()
-    if not articles:
-        print("今天還沒有處理完的新文章，不推播")
+    if not practice and not articles:
+        print("今天沒有晨練內容也沒有處理完的新文章，不推播")
         return
 
-    message = build_message(articles)
+    message = build_message(practice, articles)
     linebot.send_line_message(message)
-    print(f"已推播今日晨練摘要（{len(articles)} 篇文章）")
+    print(f"已推播今日晨練摘要（晨練：{'有' if practice else '無'}，文章 {len(articles)} 篇）")
 
 
 if __name__ == "__main__":
