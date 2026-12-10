@@ -9,6 +9,7 @@
   python src/daily_digest.py
 """
 import datetime as dt
+import subprocess
 import sys
 from pathlib import Path
 
@@ -20,6 +21,17 @@ import storage
 
 PUBLIC_SITE_BASE_URL = "https://bigwolfqq.github.io/english-reading-notes"
 VOCAB_PER_ARTICLE = 4
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+
+
+def _pull_latest():
+    """雲端排程 agent 會把當天的英語晨練內容同步進 data/morning_practice/ 並 push，
+    這裡先 pull 一次，確保讀到的是最新的（失敗也不擋，頂多當天讀到舊資料）。"""
+    result = subprocess.run(
+        ["git", "pull", "--ff-only"], cwd=PROJECT_ROOT, capture_output=True, text=True,
+    )
+    if result.returncode != 0:
+        print(f"git pull 失敗（繼續用本機現有資料）：{result.stderr.strip()}")
 
 
 def _todays_ready_articles() -> list:
@@ -60,6 +72,7 @@ def build_message(practice: dict, articles: list) -> str:
 
 
 def main():
+    _pull_latest()
     practice = _todays_practice()
     articles = _todays_ready_articles()
     if not practice and not articles:

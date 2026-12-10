@@ -123,7 +123,14 @@ def _run_git(*args) -> subprocess.CompletedProcess:
 
 
 def publish_public_site():
-    """匯出公開版網頁到 docs/，並自動 commit + push 到 GitHub Pages。"""
+    """匯出公開版網頁到 docs/，並自動 commit + push 到 GitHub Pages。
+    先 pull 一次：雲端排程 agent 可能已經把當天的英語晨練內容同步進
+    data/morning_practice/ 並 push 過，這樣匯出才會把它一起包進去，
+    也避免等下 push 自己的 docs/ 變動時跟雲端那次 push 打架。"""
+    pull = _run_git("pull", "--ff-only")
+    if pull.returncode != 0:
+        print(f"git pull 失敗（繼續用本機現有資料匯出）：{pull.stderr.strip()}")
+
     count = public_site.export()
 
     status = _run_git("status", "--porcelain", "docs")
