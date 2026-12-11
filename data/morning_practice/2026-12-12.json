@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-12",
+  "weekday": "星期六",
+  "type": "news_vocab",
+  "theme": "寵物與家庭",
+  "items": [
+    {"word": "adopt (v.)", "meaning": "領養", "example": "They decided to adopt a senior dog from the shelter."},
+    {"word": "shelter (n.)", "meaning": "收容所", "example": "The animal shelter was full of pets waiting for homes."},
+    {"word": "senior (adj.)", "meaning": "年長的", "example": "Senior pets often need extra patience and care."},
+    {"word": "calmer (adj.)", "meaning": "較穩定、較冷靜的", "example": "Older dogs are usually calmer than puppies."},
+    {"word": "bond (n./v.)", "meaning": "情感連結；建立感情", "example": "She formed a strong bond with her new cat."},
+    {"word": "awareness (n.)", "meaning": "意識、認知", "example": "Awareness about adopting older pets is growing."}
+  ],
+  "artifact_url": "https://claude.ai/artifact/LpBxeeyGn7SgDgVDzbL8CC"
+}
