@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-13",
+  "weekday": "星期日",
+  "type": "news_vocab",
+  "theme": "寵物與家庭",
+  "items": [
+    {"word": "responsibility", "meaning": "責任感", "example": "Taking care of a pet teaches children responsibility."},
+    {"word": "empathy", "meaning": "同理心", "example": "Playing with animals can help kids develop empathy."},
+    {"word": "supervise", "meaning": "監督、看顧", "example": "Parents should supervise young children around pets."},
+    {"word": "suited to", "meaning": "適合於", "example": "Choose a pet that is suited to your family's lifestyle."},
+    {"word": "reduce stress", "meaning": "減輕壓力", "example": "Spending time with a pet can reduce stress after a long day."}
+  ],
+  "artifact_url": "https://claude.ai/artifact/6g4MqhqMvjNhgxXGocNgRf"
+}
