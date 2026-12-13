@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-14",
+  "weekday": "星期一",
+  "type": "dialogue",
+  "theme": "帶小狗第一次看獸醫",
+  "items": [
+    {"speaker": "飼主", "en": "Hi, I have a 10 a.m. appointment for my puppy's first checkup.", "zh": "嗨,我約了早上十點,要帶我的小狗做第一次健康檢查。"},
+    {"speaker": "櫃檯", "en": "Great, what's his name?", "zh": "太好了,牠叫什麼名字呢?"},
+    {"speaker": "飼主", "en": "His name is Max. He's a golden retriever, about three months old.", "zh": "牠叫麥克斯,是黃金獵犬,大概三個月大。"},
+    {"speaker": "櫃檯", "en": "He's adorable! Has he had any vaccines yet?", "zh": "好可愛喔!牠打過疫苗了嗎?"},
+    {"speaker": "飼主", "en": "Yes, he got his first shot last month at the shelter.", "zh": "有,他上個月在收容所打了第一針。"},
+    {"speaker": "櫃檯", "en": "Perfect. The vet will check his weight, teeth, and heart today.", "zh": "太好了。今天獸醫會檢查他的體重、牙齒和心臟。"},
+    {"speaker": "飼主", "en": "Should I be worried about anything? He's been a little tired lately.", "zh": "我需要擔心什麼嗎?他最近好像有點沒精神。"},
+    {"speaker": "櫃檯", "en": "That's pretty normal for puppies after a growth spurt. The vet will take a look.", "zh": "小狗長太快之後會這樣很正常,獸醫會看看他的狀況。"},
+    {"speaker": "飼主", "en": "That's a relief. Thank you so much.", "zh": "那我就放心了,謝謝你。"},
+    {"speaker": "櫃檯", "en": "Of course! Please have a seat, we'll call you in a few minutes.", "zh": "不客氣!請坐一下,我們幾分鐘後會叫你的名字。"}
+  ],
+  "artifact_url": "https://claude.ai/artifact/LnFQU3k38vuYHJ1q6ttTMG"
+}
