@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-15",
+  "weekday": "週二",
+  "type": "phrases",
+  "theme": "Pets & Family 寵物與家庭",
+  "items": [
+    {
+      "en": "take after someone",
+      "zh": "像某人（外貌或個性遺傳自家人）",
+      "example": "My little brother really takes after our dad — they even laugh the same way."
+    },
+    {
+      "en": "a handful",
+      "zh": "難搞、讓人操心的人或事（常用於形容寵物或小孩）",
+      "example": "Our new puppy is such a handful — he chews everything in sight!"
+    },
+    {
+      "en": "potty-train",
+      "zh": "訓練（寵物或小孩）如廁",
+      "example": "It took us almost two months to potty-train our kitten."
+    },
+    {
+      "en": "spoil someone rotten",
+      "zh": "把某人（或寵物）寵壞",
+      "example": "Grandma spoils the dog rotten with treats every time she visits."
+    },
+    {
+      "en": "run in the family",
+      "zh": "（特質、習慣）家族遺傳、世代相傳",
+      "example": "A love of cooking really runs in our family."
+    },
+    {
+      "en": "fur baby",
+      "zh": "把寵物當成自己的孩子一樣疼愛（暱稱）",
+      "example": "She talks about her cat like it's her fur baby, not just a pet."
+    },
+    {
+      "en": "under one roof",
+      "zh": "同住一個屋簷下",
+      "example": "Three generations live together under one roof in my grandparents' house."
+    },
+    {
+      "en": "pull their weight",
+      "zh": "（家庭成員）盡自己的本分、分擔責任",
+      "example": "Every kid in our house has chores — everyone has to pull their weight."
+    }
+  ],
+  "artifact_url": "https://claude.ai/artifact/Gbbi5s3gvjjVe9UvDWkqUo"
+}
