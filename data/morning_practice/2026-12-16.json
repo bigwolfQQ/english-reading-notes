@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-16",
+  "weekday": "週三",
+  "type": "dialogue",
+  "theme": "剪頭髮預約的生活對話",
+  "items": [
+    {
+      "speaker": "顧客",
+      "en": "Hi, do you have any openings for a haircut this afternoon?",
+      "zh": "嗨，請問今天下午有空檔可以剪頭髮嗎？"
+    },
+    {
+      "speaker": "髮型師",
+      "en": "Let me check... Yes, we have a slot at 3:30. Does that work for you?",
+      "zh": "我看一下……有的，三點半有空檔，這個時間可以嗎？"
+    },
+    {
+      "speaker": "顧客",
+      "en": "Perfect. Can I also get a trim on the ends and maybe some layers?",
+      "zh": "太好了。我可以順便修一下髮尾，再打一些層次嗎？"
+    },
+    {
+      "speaker": "髮型師",
+      "en": "Sure, I can do that. Do you want to keep the same length overall?",
+      "zh": "當然可以。整體長度想維持一樣嗎？"
+    },
+    {
+      "speaker": "顧客",
+      "en": "Yes, just a little shorter, and not too many layers.",
+      "zh": "對，只要稍微剪短一點，層次不要打太多。"
+    },
+    {
+      "speaker": "髮型師",
+      "en": "Got it. I'll wash your hair first before we start cutting.",
+      "zh": "了解。我們會先幫你洗頭，再開始剪。"
+    },
+    {
+      "speaker": "顧客",
+      "en": "Sounds great. How long will the whole thing take?",
+      "zh": "聽起來不錯。整個過程大概要多久？"
+    },
+    {
+      "speaker": "髮型師",
+      "en": "About 45 minutes. You can relax and I'll bring you some tea.",
+      "zh": "大概四十五分鐘。你可以放鬆一下，我幫你倒杯茶。"
+    },
+    {
+      "speaker": "顧客",
+      "en": "Thank you so much, I really appreciate it.",
+      "zh": "真的太謝謝你了。"
+    }
+  ],
+  "artifact_url": "https://claude.ai/artifact/AwdF3jqPN2LexzgwtxG5Ei"
+}
