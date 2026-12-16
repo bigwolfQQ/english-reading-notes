@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-17",
+  "weekday": "週四",
+  "type": "phrases",
+  "theme": "科技與數位生活",
+  "items": [
+    {
+      "en": "sync up",
+      "zh": "同步",
+      "example": "Let me sync up my phone with my laptop before we leave."
+    },
+    {
+      "en": "running low on storage",
+      "zh": "儲存空間不足",
+      "example": "I need to delete some photos, I'm running low on storage."
+    },
+    {
+      "en": "glitch",
+      "zh": "（軟體）小故障、出錯",
+      "example": "The app keeps glitching every time I try to upload a video."
+    },
+    {
+      "en": "roll out",
+      "zh": "（更新）逐步推出",
+      "example": "The new update is rolling out this week, so check for it tonight."
+    },
+    {
+      "en": "keep someone in the loop",
+      "zh": "讓某人隨時掌握最新狀況",
+      "example": "She uses a group chat app to keep everyone in the loop."
+    },
+    {
+      "en": "go paperless",
+      "zh": "無紙化",
+      "example": "Our bank finally let us go paperless for all our bills."
+    },
+    {
+      "en": "tech-savvy",
+      "zh": "精通科技、對科技產品很上手的",
+      "example": "My grandma is surprisingly tech-savvy; she video calls us every week."
+    }
+  ],
+  "artifact_url": "https://claude.ai/artifact/2M2RViTyHfseJdrgpczpHS"
+}
