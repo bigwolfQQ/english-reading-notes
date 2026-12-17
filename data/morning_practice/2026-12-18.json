@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-18",
+  "weekday": "週五",
+  "type": "dialogue",
+  "theme": "電影院約看電影：兩個朋友討論週末要看什麼電影、幾點去、怎麼訂票",
+  "items": [
+    {
+      "speaker": "A",
+      "en": "Hey, do you want to catch a movie this weekend?",
+      "zh": "嘿，這週末要不要一起看電影？"
+    },
+    {
+      "speaker": "B",
+      "en": "Sure! What's playing right now?",
+      "zh": "好啊！現在有什麼電影在上映？"
+    },
+    {
+      "speaker": "A",
+      "en": "There's a new sci-fi movie that just came out. It's getting great reviews.",
+      "zh": "有一部剛上映的新科幻片，評價很不錯。"
+    },
+    {
+      "speaker": "B",
+      "en": "Sounds interesting. What time should we go?",
+      "zh": "聽起來不錯。我們要幾點去？"
+    },
+    {
+      "speaker": "A",
+      "en": "How about the 7:30 showing? We can grab dinner before that.",
+      "zh": "七點半那場怎麼樣？我們可以先去吃個晚餐。"
+    },
+    {
+      "speaker": "B",
+      "en": "Perfect. Should I book the tickets online now?",
+      "zh": "太好了。我現在要先在網路上訂票嗎？"
+    },
+    {
+      "speaker": "A",
+      "en": "Yes, please. Let's get seats near the middle, not too close to the screen.",
+      "zh": "好的，麻煩你了。我們選中間的位子，不要太靠近螢幕。"
+    },
+    {
+      "speaker": "B",
+      "en": "Got it. I'll send you the confirmation once it's done.",
+      "zh": "收到。訂好之後我會把確認訊息傳給你。"
+    }
+  ],
+  "artifact_url": "https://claude.ai/artifact/YXmTT8xZHwpZSotFcdNvgJ"
+}
