@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-19",
+  "weekday": "星期六",
+  "type": "news_vocab",
+  "theme": "食物浪費與永續消費：賣相不佳的蔬果（Imperfect Produce, Perfect Purpose）",
+  "items": [
+    {
+      "word": "imperfect",
+      "meaning": "不完美的",
+      "example": "Imperfect produce is often cheaper than perfect-looking fruit."
+    },
+    {
+      "word": "odd shape",
+      "meaning": "奇怪的形狀",
+      "example": "The potato had an odd shape, but it tasted fine."
+    },
+    {
+      "word": "reduce food waste",
+      "meaning": "減少食物浪費",
+      "example": "Buying ugly vegetables helps reduce food waste."
+    },
+    {
+      "word": "sustainable",
+      "meaning": "永續的",
+      "example": "We need a more sustainable way to grow food."
+    },
+    {
+      "word": "deliver straight to",
+      "meaning": "直接送達",
+      "example": "The company delivers fresh produce straight to your door."
+    },
+    {
+      "word": "grocery store",
+      "meaning": "雜貨店／超市",
+      "example": "I bought these apples at my local grocery store."
+    }
+  ],
+  "artifact_url": "https://claude.ai/artifact/UC6mBG4sabsmbJfKbBNuJf"
+}
