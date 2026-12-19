@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-20",
+  "weekday": "週日",
+  "type": "news_vocab",
+  "theme": "圖書館新服務：出借樂器",
+  "items": [
+    {
+      "word": "lend / lending",
+      "meaning": "出借",
+      "example": "Libraries are now lending musical instruments to the public."
+    },
+    {
+      "word": "afford",
+      "meaning": "負擔得起",
+      "example": "Not everyone can afford to buy a piano."
+    },
+    {
+      "word": "librarian",
+      "meaning": "圖書館員",
+      "example": "The librarian helped me find a good book."
+    },
+    {
+      "word": "workshop",
+      "meaning": "工作坊",
+      "example": "She attended a workshop on instrument care."
+    },
+    {
+      "word": "waiting list",
+      "meaning": "候補名單",
+      "example": "The class is full, so I'm on the waiting list."
+    },
+    {
+      "word": "organizer",
+      "meaning": "主辦人 / 籌辦者",
+      "example": "The organizer planned the whole event."
+    }
+  ],
+  "artifact_url": "https://claude.ai/artifact/3wQhGemBsVF8F9UiQyFnDK"
+}
