@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-21",
+  "weekday": "週一",
+  "type": "dialogue",
+  "theme": "飼主帶著狗狗 Max 去看獸醫，因為牠一直抓耳朵",
+  "items": [
+    {
+      "speaker": "VET",
+      "en": "Good morning! What seems to be the problem with Max today?",
+      "zh": "早安！Max 今天怎麼了？"
+    },
+    {
+      "speaker": "飼主",
+      "en": "He's been scratching his ear a lot and shaking his head.",
+      "zh": "牠最近一直在抓耳朵，還會甩頭。"
+    },
+    {
+      "speaker": "VET",
+      "en": "Let me take a look. Has he been swimming or getting wet recently?",
+      "zh": "我來看看。牠最近有游泳或弄濕身體嗎？"
+    },
+    {
+      "speaker": "飼主",
+      "en": "Yes, actually. We went to the lake last weekend.",
+      "zh": "有耶，我們上週末有去湖邊。"
+    },
+    {
+      "speaker": "VET",
+      "en": "That explains it. It looks like a mild ear infection.",
+      "zh": "那就說得通了。看起來是輕微的耳朵發炎。"
+    },
+    {
+      "speaker": "飼主",
+      "en": "Is it serious? Will he need surgery or anything?",
+      "zh": "嚴重嗎？需要動手術之類的嗎？"
+    },
+    {
+      "speaker": "VET",
+      "en": "Not at all. I'll prescribe some ear drops, and he should feel better within a week.",
+      "zh": "完全不需要。我會開一些耳滴劑，一週內他應該就會好轉。"
+    },
+    {
+      "speaker": "飼主",
+      "en": "That's a relief. Thank you so much, doctor.",
+      "zh": "那就放心了。非常謝謝您，醫生。"
+    }
+  ],
+  "artifact_url": "https://claude.ai/artifact/UZgqBSyzxbtkZh7aQBdpaw"
+}
