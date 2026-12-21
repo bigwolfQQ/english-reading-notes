@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-22",
+  "weekday": "週二",
+  "type": "phrases",
+  "theme": "手機與科技日常",
+  "items": [
+    {
+      "en": "My phone is dying.",
+      "zh": "我的手機快沒電了。",
+      "example": "Can I borrow your charger? My phone is dying."
+    },
+    {
+      "en": "The app keeps crashing.",
+      "zh": "這個應用程式一直當機。",
+      "example": "I can't order food because the app keeps crashing."
+    },
+    {
+      "en": "I'm out of storage.",
+      "zh": "我的儲存空間不夠了。",
+      "example": "I can't take any more photos. I'm out of storage."
+    },
+    {
+      "en": "Let me put it on silent.",
+      "zh": "我把它調成靜音。",
+      "example": "The meeting is starting, let me put my phone on silent."
+    },
+    {
+      "en": "My screen is cracked.",
+      "zh": "我的螢幕裂了。",
+      "example": "I dropped my phone yesterday and now my screen is cracked."
+    },
+    {
+      "en": "Can you send me the link?",
+      "zh": "你可以傳連結給我嗎？",
+      "example": "That restaurant looks great. Can you send me the link?"
+    },
+    {
+      "en": "I need to update my phone.",
+      "zh": "我需要更新手機。",
+      "example": "This app won't work until I update my phone."
+    }
+  ],
+  "artifact_url": "https://claude.ai/artifact/6NBPZoSSQmKUmM3ioWKoYm"
+}
