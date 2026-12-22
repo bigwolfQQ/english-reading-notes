@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-23",
+  "weekday": "週三",
+  "type": "dialogue",
+  "theme": "超市詢問商品",
+  "items": [
+    {
+      "speaker": "A",
+      "en": "Excuse me, could you help me find something?",
+      "zh": "不好意思，可以請你幫我找個東西嗎？"
+    },
+    {
+      "speaker": "B",
+      "en": "Of course! What are you looking for?",
+      "zh": "當然可以！你在找什麼呢？"
+    },
+    {
+      "speaker": "A",
+      "en": "I'm trying to find coconut milk, but I can't find it anywhere.",
+      "zh": "我想找椰奶，可是怎麼找都找不到。"
+    },
+    {
+      "speaker": "B",
+      "en": "Ah, it's not with the other milks. It's actually in aisle five, with the Asian food section.",
+      "zh": "啊，它不是放在一般牛奶那邊。其實是在第五走道，跟亞洲食品放在一起。"
+    },
+    {
+      "speaker": "A",
+      "en": "Really? That's not where I expected it at all.",
+      "zh": "真的嗎？完全不是我以為的地方。"
+    },
+    {
+      "speaker": "B",
+      "en": "Yeah, a lot of customers get confused by that. Let me walk you over there.",
+      "zh": "對啊，很多顧客都會被搞混。我帶你過去吧。"
+    },
+    {
+      "speaker": "A",
+      "en": "That would be great, thank you so much.",
+      "zh": "那太好了，非常謝謝你。"
+    },
+    {
+      "speaker": "B",
+      "en": "No problem. Are you looking for a specific brand?",
+      "zh": "不客氣。你有指定要哪個牌子嗎？"
+    },
+    {
+      "speaker": "A",
+      "en": "Not really, any brand works for a curry I'm making tonight.",
+      "zh": "沒有特別要哪個牌子，我今晚要煮咖哩，什麼牌子都可以。"
+    },
+    {
+      "speaker": "B",
+      "en": "Perfect, here we are. This shelf has three different brands.",
+      "zh": "太好了，到了。這個架子上有三種不同的牌子。"
+    }
+  ],
+  "artifact_url": "https://claude.ai/artifact/7iNtNPmUkTbg3ciLo5Kcas"
+}
