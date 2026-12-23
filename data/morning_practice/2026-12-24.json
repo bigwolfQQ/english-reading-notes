@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-24",
+  "weekday": "週四",
+  "type": "phrases",
+  "theme": "廚房裡的實用英語短句",
+  "items": [
+    {
+      "en": "chop up",
+      "zh": "切碎",
+      "example": "Can you chop up the onions for the soup?"
+    },
+    {
+      "en": "simmer",
+      "zh": "用小火慢煮",
+      "example": "Let the sauce simmer for twenty minutes."
+    },
+    {
+      "en": "season to taste",
+      "zh": "依個人口味調味",
+      "example": "Add some salt and pepper, and season to taste."
+    },
+    {
+      "en": "run out of",
+      "zh": "用完、缺少",
+      "example": "We ran out of eggs, so I need to go to the store."
+    },
+    {
+      "en": "follow a recipe",
+      "zh": "按照食譜做菜",
+      "example": "I always follow a recipe the first time I try a new dish."
+    },
+    {
+      "en": "preheat the oven",
+      "zh": "預熱烤箱",
+      "example": "Remember to preheat the oven before you put the cake in."
+    },
+    {
+      "en": "a pinch of",
+      "zh": "一小撮",
+      "example": "Add just a pinch of salt to bring out the flavor."
+    }
+  ],
+  "artifact_url": "https://claude.ai/artifact/L3My2k4Ucu5owMRzK34iCT"
+}
