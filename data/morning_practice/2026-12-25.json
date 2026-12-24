@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-25",
+  "weekday": "星期五",
+  "type": "dialogue",
+  "theme": "室友的電影之夜",
+  "items": [
+    {"speaker": "Mia", "en": "Hey, do you want to watch a movie tonight?", "zh": "嘿,你今晚想看電影嗎?"},
+    {"speaker": "Jake", "en": "Sure, what are you in the mood for?", "zh": "好啊,你想看哪種類型的?"},
+    {"speaker": "Mia", "en": "I was thinking something funny. I've had a long week.", "zh": "我在想看點好笑的,我這禮拜過得好累。"},
+    {"speaker": "Jake", "en": "How about that new comedy everyone's been talking about?", "zh": "那部大家都在討論的新喜劇怎麼樣?"},
+    {"speaker": "Mia", "en": "Oh, the one with the awkward family reunion?", "zh": "噢,就是那個講尷尬家庭聚會的那部嗎?"},
+    {"speaker": "Jake", "en": "Yeah, I heard it's actually really clever, not just silly.", "zh": "對啊,我聽說它其實滿聰明的,不只是胡鬧而已。"},
+    {"speaker": "Mia", "en": "Perfect. I'll grab some snacks while you set up the TV.", "zh": "太好了,你弄電視的時候我去拿點零食。"},
+    {"speaker": "Jake", "en": "Deal. Popcorn or chips tonight?", "zh": "成交。今晚要爆米花還是洋芋片?"},
+    {"speaker": "Mia", "en": "Let's do both, I'm starving.", "zh": "兩個都要啦,我快餓死了。"}
+  ],
+  "artifact_url": "https://claude.ai/artifact/3Ejs9q6rSg683ShLeSh7B3"
+}
