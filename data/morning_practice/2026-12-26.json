@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-26",
+  "weekday": "星期六",
+  "type": "news_vocab",
+  "theme": "新年新希望 × 習慣追蹤App",
+  "items": [
+    {
+      "word": "resolution",
+      "meaning": "決心／新年新希望",
+      "example": "Her resolution this year is to exercise every morning."
+    },
+    {
+      "word": "habit-tracking",
+      "meaning": "習慣追蹤",
+      "example": "The habit-tracking app sends me a reminder every evening."
+    },
+    {
+      "word": "willpower",
+      "meaning": "意志力",
+      "example": "Losing weight takes more than willpower; it takes a plan."
+    },
+    {
+      "word": "routine",
+      "meaning": "例行公事／慣例",
+      "example": "A short morning routine helps me start the day calmly."
+    },
+    {
+      "word": "streak",
+      "meaning": "連續紀錄",
+      "example": "I've kept a 30-day streak of drinking water first thing in the morning."
+    },
+    {
+      "word": "stick",
+      "meaning": "（習慣）堅持下去",
+      "example": "I hope this new habit will actually stick this time."
+    }
+  ],
+  "artifact_url": "https://claude.ai/artifact/RjFpbEgCggBvkDMprBUXQL"
+}
