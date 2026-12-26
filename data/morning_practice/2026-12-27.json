@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-27",
+  "weekday": "星期日",
+  "type": "news_vocab",
+  "theme": "都市共享單車",
+  "items": [
+    {
+      "word": "bike-sharing program",
+      "meaning": "共享單車計畫",
+      "example": "The city launched a bike-sharing program last spring."
+    },
+    {
+      "word": "commuter",
+      "meaning": "通勤族",
+      "example": "Many commuters prefer biking over sitting in traffic."
+    },
+    {
+      "word": "ridership",
+      "meaning": "搭乘／使用人數",
+      "example": "Ridership on the subway dropped during the holidays."
+    },
+    {
+      "word": "eco-friendly alternative",
+      "meaning": "環保的替代方案",
+      "example": "Walking to work is a simple eco-friendly alternative to driving."
+    },
+    {
+      "word": "crowded",
+      "meaning": "擁擠的",
+      "example": "The sidewalk gets crowded right after the shops close."
+    },
+    {
+      "word": "tidy",
+      "meaning": "整潔的",
+      "example": "New rules help keep the shared bikes parked in a tidy row."
+    }
+  ],
+  "artifact_url": "https://claude.ai/artifact/W6cWDkk8yW6JpiKWiUiDiL"
+}
