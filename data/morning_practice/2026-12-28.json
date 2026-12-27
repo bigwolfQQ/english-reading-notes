@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-28",
+  "weekday": "星期一",
+  "type": "dialogue",
+  "theme": "在健身房辦會員",
+  "items": [
+    {"speaker": "A", "en": "Hi! I'd like to sign up for a membership here.", "zh": "嗨！我想在這裡辦會員。"},
+    {"speaker": "B", "en": "Great! Are you interested in a monthly plan or an annual one?", "zh": "太好了！您想要月繳方案還是年繳方案呢？"},
+    {"speaker": "A", "en": "What's the difference in price?", "zh": "價格上有什麼差別呢？"},
+    {"speaker": "B", "en": "The monthly plan is forty dollars, but the annual plan works out to about twenty five dollars a month.", "zh": "月繳方案是 40 美元，但年繳方案平均下來一個月大約是 25 美元。"},
+    {"speaker": "A", "en": "That sounds like a better deal. I'll go with the annual plan.", "zh": "聽起來划算多了，我選年繳方案。"},
+    {"speaker": "B", "en": "Perfect. Do you have any fitness goals you're working toward?", "zh": "太好了。你有什麼正在努力的健身目標嗎？"},
+    {"speaker": "A", "en": "I want to build some strength and improve my stamina.", "zh": "我想要增加一些肌力，也想提升耐力。"},
+    {"speaker": "B", "en": "We have personal trainers who can help you get started. Would you like a free consultation?", "zh": "我們有私人教練可以協助你開始訓練，你想預約一次免費諮詢嗎？"},
+    {"speaker": "A", "en": "Yes, that would be really helpful. Thank you!", "zh": "好啊，那會很有幫助，謝謝你！"}
+  ],
+  "artifact_url": "https://claude.ai/artifact/ReMutNGn1z7C7pr5Vna2Jo"
+}
