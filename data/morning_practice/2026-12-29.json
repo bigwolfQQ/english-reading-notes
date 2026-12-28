@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-29",
+  "weekday": "星期二",
+  "type": "phrases",
+  "theme": "社群媒體英語",
+  "items": [
+    {
+      "en": "go viral",
+      "zh": "（在網路上）爆紅、迅速瘋傳",
+      "example": "Her video went viral overnight, reaching millions of views."
+    },
+    {
+      "en": "post something",
+      "zh": "發文、張貼（照片、動態）",
+      "example": "I just posted a photo from my trip to Japan."
+    },
+    {
+      "en": "double-tap",
+      "zh": "雙擊畫面（在 IG 等平台表示按讚）",
+      "example": "Just double-tap the photo if you like it."
+    },
+    {
+      "en": "unfollow someone",
+      "zh": "取消追蹤某人",
+      "example": "I decided to unfollow a few accounts that made me feel stressed."
+    },
+    {
+      "en": "throw shade (at someone)",
+      "zh": "暗諷、酸某人",
+      "example": "She was clearly throwing shade at her ex in that post."
+    },
+    {
+      "en": "doomscrolling",
+      "zh": "無止盡滑看負面新聞/動態",
+      "example": "I need to stop doomscrolling before bed; it ruins my sleep."
+    }
+  ],
+  "artifact_url": "https://claude.ai/artifact/YXWd66eHBmxYEq6BF6hmiR"
+}
