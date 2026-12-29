@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-30",
+  "weekday": "星期三",
+  "type": "dialogue",
+  "theme": "去髮廊剪頭髮 Getting a Haircut",
+  "items": [
+    {
+      "speaker": "A",
+      "en": "Hi! Welcome in. Do you have an appointment today?",
+      "zh": "嗨！歡迎光臨。你今天有預約嗎？"
+    },
+    {
+      "speaker": "B",
+      "en": "Yes, I booked a haircut for two o'clock under the name Lisa.",
+      "zh": "有的，我預約了兩點的剪髮，名字是 Lisa。"
+    },
+    {
+      "speaker": "A",
+      "en": "Great, let me check... yes, I see it. Please have a seat and I'll get you a gown.",
+      "zh": "太好了，我看一下⋯⋯對，有看到。請坐，我幫你拿件圍布。"
+    },
+    {
+      "speaker": "B",
+      "en": "Thanks. I'd like to get a few inches off, and maybe some layers.",
+      "zh": "謝謝。我想剪短幾公分，然後剪點層次。"
+    },
+    {
+      "speaker": "A",
+      "en": "Sure. Do you want to keep the same length in the front?",
+      "zh": "沒問題。瀏海前面要維持一樣的長度嗎？"
+    },
+    {
+      "speaker": "B",
+      "en": "Actually, can you trim the bangs a little too? They've been bothering me.",
+      "zh": "其實瀏海也可以幫我修一下嗎？它們最近一直困擾著我。"
+    },
+    {
+      "speaker": "A",
+      "en": "No problem at all. I'll start with a wash first, then we'll go from there.",
+      "zh": "完全沒問題。我先幫你洗頭，然後我們再繼續。"
+    },
+    {
+      "speaker": "B",
+      "en": "Sounds perfect, thank you!",
+      "zh": "聽起來很棒，謝謝！"
+    }
+  ],
+  "artifact_url": "https://claude.ai/artifact/Jn65Bu8N8AJ16iSYEUzTuB"
+}
