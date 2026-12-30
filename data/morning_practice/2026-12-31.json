@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-31",
+  "weekday": "星期四",
+  "type": "phrases",
+  "theme": "跨年與新年新希望",
+  "items": [
+    {
+      "en": "ring in the new year",
+      "zh": "迎接新年到來",
+      "example": "We're going to a rooftop party to ring in the new year."
+    },
+    {
+      "en": "New Year's resolution",
+      "zh": "新年新希望／決心",
+      "example": "My New Year's resolution is to exercise three times a week."
+    },
+    {
+      "en": "a fresh start",
+      "zh": "嶄新的開始",
+      "example": "January always feels like a fresh start for me."
+    },
+    {
+      "en": "the countdown to midnight",
+      "zh": "跨年倒數",
+      "example": "Everyone gathered in the square for the countdown to midnight."
+    },
+    {
+      "en": "out with the old, in with the new",
+      "zh": "辭舊迎新",
+      "example": "She cleaned her whole apartment. Out with the old, in with the new!"
+    },
+    {
+      "en": "stick to a resolution",
+      "zh": "堅持履行決心",
+      "example": "It's hard to stick to a resolution past February."
+    },
+    {
+      "en": "turn over a new leaf",
+      "zh": "洗心革面、重新開始",
+      "example": "He wants to turn over a new leaf and eat healthier this year."
+    }
+  ],
+  "artifact_url": "https://claude.ai/artifact/PNrG8w8E7gXTrWY37dpo17"
+}
