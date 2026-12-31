@@ -1,0 +1,49 @@
+{
+  "date": "2027-01-01",
+  "weekday": "星期五",
+  "type": "dialogue",
+  "theme": "搬新家：朋友幫忙打包的一天（Mia 來幫 Jake 搬進新公寓，兩人邊整理邊聊天）",
+  "items": [
+    {
+      "speaker": "JAKE",
+      "en": "Thanks so much for helping me move today, Mia. I really appreciate it.",
+      "zh": "謝謝妳今天來幫我搬家，我真的很感激。"
+    },
+    {
+      "speaker": "MIA",
+      "en": "No problem at all! Where do you want this box of books?",
+      "zh": "完全沒問題！這箱書你要放哪裡？"
+    },
+    {
+      "speaker": "JAKE",
+      "en": "Just set it by the bookshelf for now. I'll sort it out later.",
+      "zh": "先放在書架旁邊就好，我晚點再整理。"
+    },
+    {
+      "speaker": "MIA",
+      "en": "Got it. Wow, this new apartment has so much natural light!",
+      "zh": "了解。哇，這間新公寓採光真好！"
+    },
+    {
+      "speaker": "JAKE",
+      "en": "I know, right? That's actually the main reason I chose this place.",
+      "zh": "對啊！這其實是我選這間的主要原因。"
+    },
+    {
+      "speaker": "MIA",
+      "en": "Do you need help setting up the kitchen too?",
+      "zh": "你需要我幫忙整理廚房嗎？"
+    },
+    {
+      "speaker": "JAKE",
+      "en": "That would be great. The boxes with \"kitchen\" written on them are over there.",
+      "zh": "那就太好了。寫著「廚房」的箱子在那邊。"
+    },
+    {
+      "speaker": "MIA",
+      "en": "Perfect, I'll start unpacking those. Let's order pizza once we're done.",
+      "zh": "好，我來開始拆箱。等我們弄完就來點披薩吧。"
+    }
+  ],
+  "artifact_url": "https://claude.ai/artifact/SJ6CgJRm3BVRuWHiABTyW5"
+}
