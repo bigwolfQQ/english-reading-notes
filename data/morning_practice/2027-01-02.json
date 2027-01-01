@@ -1,0 +1,39 @@
+{
+  "date": "2027-01-02",
+  "weekday": "星期六",
+  "type": "news_vocab",
+  "theme": "歐洲城市免費共享單車新聞英文",
+  "items": [
+    {
+      "word": "bike-sharing program",
+      "meaning": "共享單車計畫",
+      "example": "A mid-sized city in Europe recently launched a free bike-sharing program to encourage residents to leave their cars at home."
+    },
+    {
+      "word": "docking station",
+      "meaning": "（單車）租借站",
+      "example": "The city installed more than 200 docking stations across neighborhoods, and residents can unlock a bike using a simple smartphone app."
+    },
+    {
+      "word": "commuter",
+      "meaning": "通勤者",
+      "example": "Many commuters report shorter, more pleasant trips to work."
+    },
+    {
+      "word": "promising",
+      "meaning": "有前景的、看好的",
+      "example": "Officials say early results are promising: traffic near the city center has already dropped."
+    },
+    {
+      "word": "initiative",
+      "meaning": "倡議、計畫方案",
+      "example": "Environmental groups have praised the initiative as a simple step toward cleaner air and a healthier lifestyle."
+    },
+    {
+      "word": "encourage",
+      "meaning": "鼓勵",
+      "example": "A mid-sized city in Europe recently launched a free bike-sharing program to encourage residents to leave their cars at home."
+    }
+  ],
+  "artifact_url": "https://claude.ai/artifact/81bJgTabKQJ6YxAtL27ErV"
+}
